@@ -1,0 +1,3 @@
+# Rastgele yorum: !@#$
+let arr[0] = [1, 2, 3];
+let isValid = arr[0] == 1;

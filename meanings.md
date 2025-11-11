@@ -1,0 +1,18 @@
+# Türkçe yazılan kelimelerin İngilizce karşılığı
+LET, DEF, IF, ELSE İngilizce zaten   
+TANIMLAYICI = IDENTIFIER   
+
+TAMSAYI = INTEGER  
+ONDALIKLI = FLOAT  
+ESIT = EQUAL  
+TOPLA = PLUS  
+CIKAR = MINUS  
+CARP = TIMES  
+BOL = DIVIDE  
+VIRGUL = COMMA  
+SOLPARANTEZ = LPAREN  
+SAGPARANTEZ = RPAREN    
+SOLSUSLUPARAN = LBRACE  
+SAGSUSLUPARAN = RBRACE
+
+Let's skip comments for now...
